@@ -71,12 +71,6 @@ function scenario_builder()
     location_3 = -8;
     location_4 = -10;
     
-    % hShape.spawn([location_1,-1,0.25], [0,0,0], [1,1,0.5], hShape.SHAPE_CUBE, true);
-    % hShape.set_material_properties([0.8,0,0], 1, false, true);
-    % hShape.set_physics_properties(true, box_mass, 0.01, 0.0, 0.0, 0.7, hShape.COMBINE_AVERAGE, 0.3, hShape.COMBINE_AVERAGE, true);   
-    % hShape.spawn([location_1,1,0.25], [0,0,0], [1,1,0.5], hShape.SHAPE_CUBE, true);
-    % hShape.set_material_properties([0.8,0,0], 1, false, true);
-    % hShape.set_physics_properties(true, box_mass, 0.01, 0.0, 0.0, 0.7, hShape.COMBINE_AVERAGE, 0.3, hShape.COMBINE_AVERAGE, true);
     hShape.spawn([location_1,0,0.3], [0,0,0], [1,3,0.6], hShape.SHAPE_CUBE, true);
     hShape.set_material_properties([0.6,0,0], 1, false, true);
     hShape.set_physics_properties(true, box_mass, 0.01, 0.0, 0.0, 0.7, hShape.COMBINE_AVERAGE, 0.3, hShape.COMBINE_AVERAGE, true);
@@ -94,12 +88,6 @@ function scenario_builder()
     hShape.set_physics_properties(true, box_mass, 0.01, 0.0, 0.0, 0.7, hShape.COMBINE_AVERAGE, 0.3, hShape.COMBINE_AVERAGE, true);
     pause(0.25);
 
-    % hShape.spawn([location_2,-1,0.5], [0,0,0], [1,1,1.0], hShape.SHAPE_CUBE, true);
-    % hShape.set_material_properties([0,0.8,0], 1, false, true);
-    % hShape.set_physics_properties(true, box_mass, 0.01, 0.0, 0.0, 0.7, hShape.COMBINE_AVERAGE, 0.3, hShape.COMBINE_AVERAGE, true);   
-    % hShape.spawn([location_2,1,0.5], [0,0,0], [1,1,1.0], hShape.SHAPE_CUBE, true);
-    % hShape.set_material_properties([0,0.8,0], 1, false, true);
-    % hShape.set_physics_properties(true, box_mass, 0.01, 0.0, 0.0, 0.7, hShape.COMBINE_AVERAGE, 0.3, hShape.COMBINE_AVERAGE, true);
     hShape.spawn([location_2,0,0.6], [0,0,0], [1,3,1.1], hShape.SHAPE_CUBE, true);
     hShape.set_material_properties([0,0.6,0], 1, false, true);
     hShape.set_physics_properties(true, box_mass, 0.01, 0.0, 0.0, 0.7, hShape.COMBINE_AVERAGE, 0.3, hShape.COMBINE_AVERAGE, true);
@@ -117,12 +105,6 @@ function scenario_builder()
     hShape.set_physics_properties(true, box_mass, 0.01, 0.0, 0.0, 0.7, hShape.COMBINE_AVERAGE, 0.3, hShape.COMBINE_AVERAGE, true);
     pause(0.25);
 
-    % hShape.spawn([location_3,-1,0.25], [0,0,0], [1,1,0.5], hShape.SHAPE_CUBE, true);
-    % hShape.set_material_properties([0.8,0.8,0], 1, false, true);
-    % hShape.set_physics_properties(true, box_mass, 0.01, 0.0, 0.0, 0.7, hShape.COMBINE_AVERAGE, 0.3, hShape.COMBINE_AVERAGE, true);   
-    % hShape.spawn([location_3,1,0.25], [0,0,0], [1,1,0.5], hShape.SHAPE_CUBE, true);
-    % hShape.set_material_properties([0.8,0.8,0], 1, false, true);
-    % hShape.set_physics_properties(true, box_mass, 0.01, 0.0, 0.0, 0.7, hShape.COMBINE_AVERAGE, 0.3, hShape.COMBINE_AVERAGE, true);
     hShape.spawn([location_3,0,0.3], [0,0,0], [1,3,0.6], hShape.SHAPE_CUBE, true);
     hShape.set_material_properties([0.6,0.6,0], 1, false, true);
     hShape.set_physics_properties(true, box_mass, 0.01, 0.0, 0.0, 0.7, hShape.COMBINE_AVERAGE, 0.3, hShape.COMBINE_AVERAGE, true);
@@ -148,16 +130,6 @@ function scenario_builder()
     hShape.set_material_properties([0.8,0,0.8], 1, false, true);
     hShape.set_physics_properties(true, box_mass, 0.01, 0.0, 0.0, 0.7, hShape.COMBINE_AVERAGE, 0.3, hShape.COMBINE_AVERAGE, true);
     pause(0.25);
-    % hShape.spawn([location_4,0,1.1], [0,0,0], [1,3,0.1], hShape.SHAPE_CUBE, true);
-    % hShape.set_material_properties([0.6,0,0.6], 1, false, true);
-    % hShape.set_physics_properties(true, box_mass, 0.01, 0.0, 0.0, 0.7, hShape.COMBINE_AVERAGE, 0.3, hShape.COMBINE_AVERAGE, true);
-    % pause(0.25);
-    % hShape.spawn([location_4,-1,1.7], [0,0,0], [1,1,1], hShape.SHAPE_CUBE, true);
-    % hShape.set_material_properties([0.8,0,0.8], 1, false, true);
-    % hShape.set_physics_properties(true, box_mass, 0.01, 0.0, 0.0, 0.7, hShape.COMBINE_AVERAGE, 0.3, hShape.COMBINE_AVERAGE, true);
-    % hShape.spawn([location_4,1,1.7], [0,0,0], [1,1,1], hShape.SHAPE_CUBE, true);
-    % hShape.set_material_properties([0.8,0,0.8], 1, false, true);
-    % hShape.set_physics_properties(true, box_mass, 0.01, 0.0, 0.0, 0.7, hShape.COMBINE_AVERAGE, 0.3, hShape.COMBINE_AVERAGE, true);
     hShape.spawn([location_4,0,1.6], [0,0,0], [1,3,1.1], hShape.SHAPE_CUBE, true);
     hShape.set_material_properties([0.6,0,0.6], 1, false, true);
     hShape.set_physics_properties(true, box_mass, 0.01, 0.0, 0.0, 0.7, hShape.COMBINE_AVERAGE, 0.3, hShape.COMBINE_AVERAGE, true);
