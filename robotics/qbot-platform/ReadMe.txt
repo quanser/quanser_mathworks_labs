@@ -5,6 +5,8 @@ Start 2x MATLAB sessions for this demo.
 You will need:
 - Logitech F710 Wireless Gamepad connected to your PC.
 - Virtual QBot Platform license.
+- Lidar Toolbox
+- Navigation Toolbox
 
 In MATLAB 1:
 - Open robot_app.slx
